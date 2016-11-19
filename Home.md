@@ -34,7 +34,7 @@ For raspberry pi 2 and pi 3, use
 ```bash
 echo "deb https://dl.bintray.com/fg2it/deb jessie main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
 ```
-> change `jessie` for `wheezy` if your on wheezy
+> change `jessie` for `wheezy` if you are on wheezy
 
 > change `main` for `testing` if you want to install beta release (currently, only `testing` is available for pi 1; using `main` will produce an error during `apt-get update`)
 
