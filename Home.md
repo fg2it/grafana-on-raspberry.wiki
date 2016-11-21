@@ -26,7 +26,7 @@ curl https://bintray.com/user/downloadSubjectPublicKey?username=bintray | sudo a
 ### Update your apt source
 For raspberry pi 1, use
 ```bash
-echo "https://dl.bintray.com/fg2it/deb-rpi-1b jessie main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
+echo "deb https://dl.bintray.com/fg2it/deb-rpi-1b jessie main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
 ```
 (this repo works also for pi 2 and pi 3, but the binary could be slower than the next one)
 
