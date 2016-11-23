@@ -4,20 +4,33 @@ This repo intends to provide [Grafana](http://grafana.org/) deb packages for Ras
 # Current State
 For **raspberry pi 2 and 3** (wheezy and jessie distro), you can use the last stable [v3.1.1 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v3.1.1-wheezy-jessie) or the [v4.0.0-beta1 release](https://github.com/grafana/grafana/releases/tag/v4.0.0-beta1).
 
-For **raspberry pi 1** (wheezy and jessie distro), you will have to use the [bintray repo](https://github.com/fg2it/grafana-on-raspberry/wiki#from-bintray-debian-repository).
+For **raspberry pi 1** (wheezy and jessie distro), you will have to use the [bintray repo](https://github.com/fg2it/grafana-on-raspberry/wiki#with-apt-from-bintray-debian-repository).
 
 # Doc
 Beside install that requires rather straightforward changes, there is nothing specific about these builds. So see the [official doc](http://docs.grafana.org/installation/configuration/).
 
 # Install
-## From Github Release
+## By Hand
+### From Github Release
 (only for raspberry pi 2 and pi 3)
 ```bash 
 sudo apt-get install adduser libfontconfig
 curl -L https://github.com/fg2it/grafana-on-raspberry/releases/download/v3.1.1-wheezy-jessie/grafana_3.1.1-1472506485_armhf.deb -o /tmp/grafana_3.1.1-1472506485_armhf.deb
 sudo dpkg -i /tmp/grafana_3.1.1-1472506485_armhf.deb
 ```
-## From Bintray Debian Repository
+### From Bintray
+You can also download `.deb` package from the Bintray repo :
+- For pi 1: https://dl.bintray.com/fg2it/deb-rpi-1b 
+- For pi 2 and pi3 : https://dl.bintray.com/fg2it/deb
+(look in `main/` and `testing`).
+Once you selected the package, you can proceed as for Github release, eg:
+```bash
+sudo apt-get install adduser libfontconfig
+curl -L https://dl.bintray.com/fg2it/deb-rpi-1b/testing/g/:grafana_4.0.0-1479761163beta2_armhf.deb -o /tmp/grafana_4.0.0-1479761163beta2_armhf.deb
+sudo dpkg -i /tmp/grafana_4.0.0-1479761163beta2_armhf.deb
+```
+
+## With `apt` From Bintray Debian Repository
 ### Install some packages and add the bintray pubkey to the apt keyring
 ```bash
 sudo apt-get install apt-transport-https curl
@@ -26,9 +39,10 @@ curl https://bintray.com/user/downloadSubjectPublicKey?username=bintray | sudo a
 ### Update your apt source
 For raspberry pi 1, use
 ```bash
-echo "deb https://dl.bintray.com/fg2it/deb-rpi-1b jessie main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
+echo "deb https://dl.bintray.com/fg2it/deb-rpi-1b jessie testing" | sudo tee -a /etc/apt/sources.list.d/grafana.list
 ```
 (this repo works also for pi 2 and pi 3, but the binary could be slower than the next one)
+> **Currently, only `testing` is available for pi 1; using `main` will produce an error during `apt-get update`.** This will remain so until v4.0.0 is released.
 
 For raspberry pi 2 and pi 3, use
 ```bash
@@ -36,7 +50,7 @@ echo "deb https://dl.bintray.com/fg2it/deb jessie main" | sudo tee -a /etc/apt/s
 ```
 > change `jessie` for `wheezy` if you are on wheezy
 
-> change `main` for `testing` if you want to install beta release (currently, only `testing` is available for pi 1; using `main` will produce an error during `apt-get update`)
+> change `main` for `testing` if you want to install beta release.
 
 ### Install
 ```bash
