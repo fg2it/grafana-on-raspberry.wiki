@@ -2,7 +2,7 @@
 This repo intends to provide [Grafana](http://grafana.org/) deb packages for Raspberry Pi. These packages are **unofficial** builds, made with as few modifications as possible from the original Grafana [repo](https://github.com/grafana/grafana). In fact, last builds are made with no modification at all.
 
 # Current State
-For **raspberry pi 2 and 3** (wheezy and jessie distro), you can use the last stable [v4.0.1 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v4.0.1) or the previous last stable [v3.1.1 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v3.1.1-wheezy-jessie).
+For **raspberry pi 2 and 3** (wheezy and jessie distro), you can use the last stable [v4.1.0 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v4.1.0) or the last stable [v3 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v3.1.1-wheezy-jessie).
 
 For **raspberry pi 1** (wheezy and jessie distro), you will have to use the [bintray repo](https://github.com/fg2it/grafana-on-raspberry/wiki#with-apt-from-bintray-debian-repository).
 
@@ -74,6 +74,6 @@ See the [Readme](https://github.com/fg2it/grafana-on-raspberry/tree/master/docke
 
 # DIY
 I try to provide extensive notes on how I built the packages. You can find them in the repo.
-* For the **current stable** version, have a look at [ci](https://github.com/fg2it/grafana-on-raspberry/tree/v4.0.1/ci) directory.
-* For the **previous stable** v3.1.1 version, have a look at [Readme.txt](https://github.com/fg2it/grafana-on-raspberry/blob/master/old-versions/wheezy-jessie/README.md) for the debian package.
+* For the **current stable** version, have a look at [ci](https://github.com/fg2it/grafana-on-raspberry/tree/v4.1.0/ci) directory.
+* For the **last stable v3** version, have a look at [Readme.txt](https://github.com/fg2it/grafana-on-raspberry/blob/master/old-versions/wheezy-jessie/README.md) for the debian package.
 * For the docker images, this is less user friendly : see the [Dockerfile](https://github.com/fg2it/grafana-on-raspberry/blob/master/docker/v3.x/Dockerfile) and related scripts in the corresponding [folder](https://github.com/fg2it/grafana-on-raspberry/tree/master/docker/v3.x).
