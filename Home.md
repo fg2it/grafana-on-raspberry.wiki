@@ -70,10 +70,10 @@ curl -sS https://registry.hub.docker.com/v2/repositories/fg2it/grafana-armhf/tag
 ```
 
 ## Docker Container Doc
-See the [Readme](https://github.com/fg2it/grafana-on-raspberry/tree/master/docker/v3.x#running-your-grafana-container). It is based on the official [doc](https://github.com/grafana/grafana-docker/tree/aff14bd707682870b9d5f2f2b62d2eb09f734923#running-your-grafana-container) with obvious changes.
+See the [Readme](https://github.com/fg2it/grafana-on-raspberry/tree/master/docker/v4.x#running-your-grafana-container). It is based on the official [doc](https://github.com/grafana/grafana-docker/tree/8e4f7054e1b1fa6eb1d0e06c7e81fc92514a98d6#running-your-grafana-container) with obvious changes.
 
 # DIY
 I try to provide extensive notes on how I built the packages. You can find them in the repo.
 * For the **current stable** version, have a look at [ci](https://github.com/fg2it/grafana-on-raspberry/tree/v4.1.0/ci) directory.
 * For the **last stable v3** version, have a look at [Readme.txt](https://github.com/fg2it/grafana-on-raspberry/blob/master/old-versions/wheezy-jessie/README.md) for the debian package.
-* For the docker images, this is less user friendly : see the [Dockerfile](https://github.com/fg2it/grafana-on-raspberry/blob/master/docker/v3.x/Dockerfile) and related scripts in the corresponding [folder](https://github.com/fg2it/grafana-on-raspberry/tree/master/docker/v3.x).
+* For the docker images, this is less user friendly : see the [Dockerfile](https://github.com/fg2it/grafana-on-raspberry/blob/master/docker/v4.x/Dockerfile) and related scripts in the corresponding [folder](https://github.com/fg2it/grafana-on-raspberry/tree/master/docker/v4.x).
