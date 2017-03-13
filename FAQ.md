@@ -12,3 +12,8 @@ For my package to run on your board, your board has to meet two requirements :
 - it must provide the dynamic lib used by `grafana-cli`, `grafana-server` and `phantomjs` binaries provided by the package.
 
 The last part should be met if you are using a debian based os like wheezy, jessie, xenial or yakkety (try `lsb_release -a` or `hostnamectl` to check that).
+
+Examples that seems to work:
+- some [odroid board](https://primalcortex.wordpress.com/2017/02/23/setting-up-a-grafana-dashboard-using-node-red-and-influxdb-part-1-installing/)
+- some [orange pi board (xenial?)](http://www.d0wn.com/install-grafana-4-on-a-pi/)
+- [orange pi pc/armbian](https://blog.jokielowie.com/en/2016/11/domoticz-cz-5-grafana-influxdb-telegraf-latwe-i-piekne-wykresy/)
