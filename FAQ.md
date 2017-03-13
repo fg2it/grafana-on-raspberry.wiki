@@ -10,4 +10,5 @@ On *ubuntu/yakkety* (16.10), I did the same tests and it works too.
 For my package to run on your board, your board has to meet two requirements : 
 - it must have a cpu compatible with either armv6 or armv7 instruction set
 - it must provide the dynamic lib used by `grafana-cli`, `grafana-server` and `phantomjs` binaries provided by the package.
+
 The last part should be met if you are using a debian based os like wheezy, jessie, xenial or yakkety (try `lsb_release -a` or `hostnamectl` to check that).
