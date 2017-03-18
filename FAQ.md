@@ -14,6 +14,6 @@ For my package to run on your board, your board has to meet two requirements :
 The last part should be met if you are using a debian based os like wheezy, jessie, xenial or yakkety (try `lsb_release -a` or `hostnamectl` to check that).
 
 Examples that seems to work:
-- [odroid C1+/ubuntu trusty 14.0 lts](https://primalcortex.wordpress.com/2017/02/23/setting-up-a-grafana-dashboard-using-node-red-and-influxdb-part-1-installing/)
+- [odroid C1+/ubuntu trusty 14.04 lts](https://primalcortex.wordpress.com/2017/02/23/setting-up-a-grafana-dashboard-using-node-red-and-influxdb-part-1-installing/)
 - [orange pi zero/armbian-ubuntu xenial (legacy 3.4.113)](http://www.d0wn.com/install-grafana-4-on-a-pi/)
 - [orange pi pc/armbian](https://blog.jokielowie.com/en/2016/11/domoticz-cz-5-grafana-influxdb-telegraf-latwe-i-piekne-wykresy/)
