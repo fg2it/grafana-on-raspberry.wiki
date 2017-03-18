@@ -15,5 +15,5 @@ The last part should be met if you are using a debian based os like wheezy, jess
 
 Examples that seems to work:
 - [odroid C1+/ubuntu trusty 14.0 lts](https://primalcortex.wordpress.com/2017/02/23/setting-up-a-grafana-dashboard-using-node-red-and-influxdb-part-1-installing/)
-- some [orange pi board (xenial?)](http://www.d0wn.com/install-grafana-4-on-a-pi/)
+- [orange pi zero/armbian-ubuntu xenial (legacy 3.4.113)](http://www.d0wn.com/install-grafana-4-on-a-pi/)
 - [orange pi pc/armbian](https://blog.jokielowie.com/en/2016/11/domoticz-cz-5-grafana-influxdb-telegraf-latwe-i-piekne-wykresy/)
