@@ -68,7 +68,7 @@ echo "deb https://dl.bintray.com/fg2it/deb jessie main" | sudo tee -a /etc/apt/s
 #### For arm64
 use
 ```bash
-echo "https://bintray.com/fg2it/deb-arm64/grafana-on-raspberry/ jessie experimental" | sudo tee -a /etc/apt/sources.list.d/grafana.list
+echo "deb https://bintray.com/fg2it/deb-arm64/grafana-on-raspberry/ jessie experimental" | sudo tee -a /etc/apt/sources.list.d/grafana.list
 ```
 > you can also use `stretch`
 
