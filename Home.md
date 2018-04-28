@@ -4,7 +4,7 @@ This repo intends to provide [Grafana](http://grafana.org/) deb packages for Ras
 # Current State
 For **raspberry pi 2 and 3** (wheezy, jessie and stretch distro), you can use 
 - last release [release](https://github.com/fg2it/grafana-on-raspberry/releases/latest)
-- last stable [v4.6.3 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v4.6.3)
+- last stable [v4 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v4.6.3)
 - last stable [v3 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v3.1.1-wheezy-jessie).
 
 For **raspberry pi 1** (wheezy, jessie, stretch distro), you will have to use the [bintray repo](https://github.com/fg2it/grafana-on-raspberry/wiki#with-apt-from-bintray-debian-repository).
@@ -68,9 +68,10 @@ echo "deb https://dl.bintray.com/fg2it/deb jessie main" | sudo tee -a /etc/apt/s
 #### For arm64
 use
 ```bash
-echo "deb https://bintray.com/fg2it/deb-arm64/grafana-on-raspberry/ jessie experimental" | sudo tee -a /etc/apt/sources.list.d/grafana.list
+echo "deb https://bintray.com/fg2it/deb-arm64/grafana-on-raspberry/ stretch main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
 ```
-> you can also use `stretch`
+> you can also use `jessie` instead of `stretch`.
+> Prior to v5.1.0, arm64 packages were only available in "experimental". From v5.1.0, packages are in `main` or `testing` (for beta).
 
 ### Step 2: Install
 ```bash
@@ -93,6 +94,7 @@ See the [Readme](https://github.com/fg2it/grafana-on-raspberry/tree/master/docke
 
 # DIY
 I try to provide extensive notes on how I built the packages. You can find them in the repo.
-* For the **current stable** version, have a look at [ci](https://github.com/fg2it/grafana-on-raspberry/tree/v4.6.3/ci) directory.
+* For the **last stable** version, have a look at [ci](https://github.com/fg2it/grafana-on-raspberry/tree/v5.1.0/ci) directory.
+* For the **last stable v4** version, have a look at [ci](https://github.com/fg2it/grafana-on-raspberry/tree/v4.6.3/ci) directory.
 * For the **last stable v3** version, have a look at [Readme.txt](https://github.com/fg2it/grafana-on-raspberry/blob/master/old-versions/wheezy-jessie/README.md) for the debian package.
 * For the docker images, this is less user friendly : see the [Dockerfile](https://github.com/fg2it/grafana-on-raspberry/blob/master/docker/v4.x/Dockerfile) and related scripts in the corresponding [folder](https://github.com/fg2it/grafana-on-raspberry/tree/master/docker/v4.x).
