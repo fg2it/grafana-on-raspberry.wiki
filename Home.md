@@ -15,16 +15,18 @@ If you are using unofficial builds from this repo, you are invited to upgrade to
 # What
 This repo intends to provide [Grafana](http://grafana.org/) deb packages for Raspberry Pi and arm64. These packages are **unofficial** builds, made with as few modifications as possible from the original Grafana [repo](https://github.com/grafana/grafana). In fact, last builds are made with no modification at all.
 
-# Current State
+# State: End of Life
+**The last supported version is v5.1.4. From v5.2.0, you should use official release for arm/arm64.**
+
 For **raspberry pi 2 and 3** (wheezy, jessie and stretch distro), you can use 
-- last release [release](https://github.com/fg2it/grafana-on-raspberry/releases/latest)
+- last release [v5.1.4 release](https://github.com/fg2it/grafana-on-raspberry/releases/latest)
 - last stable [v4 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v4.6.3)
 - last stable [v3 release](https://github.com/fg2it/grafana-on-raspberry/releases/tag/v3.1.1-wheezy-jessie).
 
 For **raspberry pi 1** (wheezy, jessie, stretch distro), you will have to use the [bintray repo](https://github.com/fg2it/grafana-on-raspberry/wiki#with-apt-from-bintray-debian-repository).
 
 For **arm64** (jessie, stretch), you can use
-- last release [release](https://github.com/fg2it/grafana-on-raspberry/releases/latest)
+- last release [v5.1.4 release](https://github.com/fg2it/grafana-on-raspberry/releases/latest)
 
 # Doc
 Beside install that requires rather straightforward changes, there is nothing specific about these builds. So see the [official doc](http://docs.grafana.org/installation/configuration/).
